@@ -702,8 +702,4 @@ cd /etc
 cat /etc/os-release
 ```
 
-## Goal
-
-The goal of this repository is to help beginners understand how Linux organizes files and directories.
-```
 
