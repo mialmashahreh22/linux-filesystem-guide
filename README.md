@@ -1,34 +1,4 @@
-# The Complete Linux Filesystem Guide
-
-**Topic:** Linux / Filesystem  
-**Report type:** GitHub README-style technical report  
-**Main idea:** Explaining the most important Linux filesystem directories, their purpose, examples, and safe usage.
-
----
-
-## 1. Introduction
-
-Linux is an operating system that organizes all files and system components inside one main directory called the **root directory**, written as `/`. Unlike Windows, which often separates drives as `C:`, `D:`, and so on, Linux places everything under one unified filesystem tree.
-
-Understanding the Linux filesystem is important for system administration, cybersecurity, programming, cloud computing, and troubleshooting. Every directory has a specific role. Some directories store user files, some store configuration files, some contain programs, and others represent hardware devices or live system information.
-
-This report explains the most important Linux filesystem directories using a simple technical style, with examples of terminal commands and a clear overview for each directory.
-
----
-
-## 2. Report Objectives
-
-The objectives of this report are:
-
-- To explain the structure of the Linux filesystem.
-- To identify the purpose of important Linux directories.
-- To show examples of commands used to explore each directory.
-- To explain why each directory matters in real system administration.
-- To support GitHub documentation using a clean README-style format.
-
----
-
-## 3. What Is the Linux Filesystem?
+## . What Is the Linux Filesystem?
 
 The Linux filesystem is a hierarchical structure used to organize files, programs, configuration, users, devices, logs, and system information. The top of the structure is the root directory `/`.
 
@@ -48,7 +18,7 @@ bin boot dev etc home lib mnt opt proc root sys tmp usr var
 
 ---
 
-## 4. Main Linux Filesystem Directories
+## . Main Linux Filesystem Directories
 
 This report covers the following important directories:
 
